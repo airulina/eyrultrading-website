@@ -1,65 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="ms">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="EYRUL TRADING is a Malaysian business building software, mobile applications and digital products. Discover EPOS LIVE and our upcoming projects.">
-  <meta name="theme-color" content="#102b46">
-  <title>EYRUL TRADING | Software & Digital Products</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EYRUL TRADING | Servis Bina Aplikasi Android di Malaysia</title>
+<meta name="description" content="Servis bina aplikasi Android oleh EYRUL TRADING. Projek ringkas terpilih boleh bermula bawah RM100. Hubungi kami melalui e-mel untuk bincangkan skop.">
+<meta name="theme-color" content="#142c26">
+<link rel="canonical" href="https://eyrultrading-website.onrender.com/">
+<style>
+:root{color-scheme:light;--green:#142c26;--forest:#1c493a;--ink:#142b24;--muted:#4a6057;--paper:#f7f7ef;--line:#dce2d7;--lime:#dcf3a2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:.23em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #9b5c00;outline-offset:5px}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);background:#fff;padding:.5rem 1rem;z-index:3}.skip:focus{transform:none}
+.sitebar{background:#fff;border-bottom:1px solid var(--line)}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}.brand{text-decoration:none;display:inline-flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.055em;font-size:.9rem;line-height:1.15}.brand small{display:block;font-weight:650;font-size:.63rem;letter-spacing:.16em;margin-top:5px;color:var(--muted)}.mark{display:grid;place-items:center;background:var(--green);color:var(--lime);width:43px;height:43px;border-radius:13px;flex:none;font-weight:850}.nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px 24px}.nav a{font-size:.92rem;padding:10px 0;text-decoration:none;font-weight:650}.nav a:hover{text-decoration:underline}
+.hero{background:var(--green);color:#fff;overflow:hidden}.hero-inner{display:grid;grid-template-columns:1.14fr 1fr;align-items:center;gap:clamp(22px,6vw,90px);padding:clamp(62px,9vw,120px) 0}.overline{text-transform:uppercase;font-size:.73rem;letter-spacing:.18em;font-weight:760;margin:0 0 14px;color:var(--forest)}.hero .overline{color:var(--lime)}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}h1{font-size:clamp(2.65rem,5.55vw,5rem);margin-bottom:22px;font-weight:820}h1 span{color:var(--lime)}.lede{font-size:clamp(1.02rem,1.5vw,1.2rem);color:#d6e6db;max-width:39ch;margin-bottom:28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;min-height:48px;justify-content:center;align-items:center;gap:.45em;padding:10px 17px;border:1px solid #78998a;border-radius:10px;font-weight:750;font-size:.92rem;text-decoration:none}.button:hover{background:#28463c}.button.primary{background:var(--lime);color:var(--ink);border-color:var(--lime)}.button.primary:hover{background:#ecffc1}.hero a:focus-visible{outline-color:var(--lime)}.hero-art{display:block;width:100%;height:auto;max-height:410px}
+section[id]{scroll-margin-top:28px}.section{padding:clamp(49px,7vw,88px) 0}.section h2{font-size:clamp(2.02rem,4.2vw,3.4rem);margin-bottom:14px}.intro{color:var(--muted);max-width:58ch;margin-bottom:28px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.card{display:flex;flex-direction:column;min-width:0;padding:24px;background:#fff;border:1px solid var(--line);border-radius:17px}.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:23px}.icon{display:grid;place-items:center;flex:none;width:49px;height:49px;border-radius:13px;background:#e5f0dc;color:#214336}.icon.game{background:#f5e9d3;color:#634716}.icon svg{width:27px;height:27px}.card h3{font-size:1.55rem;margin-bottom:10px}.card p{color:var(--muted);font-size:.95rem;margin-bottom:20px}.card a{align-self:flex-start;margin-top:auto;min-height:44px;display:inline-flex;align-items:center;gap:.35em;font-size:.88rem;font-weight:760;color:var(--forest)}
+.company{background:#eaf0e5;border-block:1px solid var(--line)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,8vw,104px)}.columns p:not(.overline){color:var(--muted);max-width:49ch}.support-links{margin-top:10px;display:grid}.support-links a{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #c8d4c7;text-decoration:none;font-size:.92rem;font-weight:700}.support-links a:hover{text-decoration:underline}.sitefoot{background:#fff}.foot-inner{display:flex;align-items:center;justify-content:space-between;gap:18px 32px;flex-wrap:wrap;padding:26px 0;color:var(--muted);font-size:.82rem}
+@media(max-width:850px){.hero-inner{gap:24px}}@media(max-width:620px){.wrap{width:calc(100% - 36px)}.header-inner{flex-direction:column;align-items:flex-start;gap:8px;padding:14px 0 6px}.nav{gap:0 20px}.nav a{font-size:.86rem}.hero-inner,.columns,.cards{grid-template-columns:minmax(0,1fr)}.hero-inner{gap:37px;padding:48px 0 34px}.hero-art{width:min(100%,410px);justify-self:center}.card{padding:21px}.foot-inner{align-items:flex-start;flex-direction:column}}
+</style>
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="index.html"><span class="brand-mark">EY</span><span>EYRUL TRADING<small>SOFTWARE & DIGITAL PRODUCTS</small></span></a>
-  <nav aria-label="Main navigation">
-    <a href="#about">About</a><a href="#products">Our Products</a><a href="privacy-policy.html">Privacy</a><a href="delete-account.html">Delete Account</a><a href="contact.html">Contact</a>
-  </nav>
-</header>
-<main>
-  <section class="hero">
-    <div class="eyebrow">MALAYSIA · SOFTWARE · DIGITAL PRODUCTS</div>
-    <h1>Building useful digital products <em>for everyday life.</em></h1>
-    <p>EYRUL TRADING is a Malaysian business focused on developing software, mobile applications and digital experiences for people and businesses.</p>
-    <div class="actions"><a class="button primary" href="#products">Explore our products</a><a class="button secondary" href="contact.html">Get in touch</a></div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="eyebrow">WHO WE ARE</div>
-    <h2>Technology with a practical purpose.</h2>
-    <p>We build and explore digital products across different categories, from business tools to mobile entertainment. Our aim is to make technology practical, accessible and useful.</p>
-    <p class="note">EYRUL TRADING is a business registered in Malaysia. Official business details, including registration information, will be published once verified against the current SSM record.</p>
-  </section>
-
-  <section id="products" class="section">
-    <div class="eyebrow">OUR PORTFOLIO</div>
-    <h2>Products & projects</h2>
-    <p>Explore our current product and projects in development. More products may be introduced over time.</p>
-    <div class="app-grid">
-      <article class="app-card">
-        <div class="app-card-top"><div class="app-icon">EPOS<br><b>LIVE</b></div><span class="status status-live">Available</span></div>
-        <h3>EPOS LIVE</h3>
-        <p>An Android point-of-sale application designed to help businesses manage sales and day-to-day operations.</p>
-        <a class="text-link" href="https://play.google.com/store/apps/details?id=my.epos.live" target="_blank" rel="noopener">View on Google Play ↗</a>
-      </article>
-      <article class="app-card">
-        <div class="app-card-top"><div class="app-icon game-icon">EY<br><b>CR</b></div><span class="status status-dev">In development</span></div>
-        <h3>EY Coin Rush</h3>
-        <p>A mobile game project currently in development. More information will be shared when it is ready.</p>
-        <span class="muted-label">Coming soon</span>
-      </article>
-    </div>
-  </section>
-
-  <section class="section split">
-    <div><div class="eyebrow">HELP & INFORMATION</div><h2>Here when you need us.</h2><p>Access product policies, account support information and contact details in one place.</p></div>
-    <div class="link-list"><a href="privacy-policy.html">Privacy Policy <span>→</span></a><a href="delete-account.html">Account deletion <span>→</span></a><a href="contact.html">Contact & Support <span>→</span></a></div>
-  </section>
+<a class="skip" href="#main">Langkau ke kandungan</a>
+<header class="sitebar"><div class="wrap header-inner">
+<a class="brand" href="./" aria-label="Laman utama EYRUL TRADING"><span class="mark" aria-hidden="true">EY</span><span>EYRUL TRADING<small>PEMBANGUN APLIKASI · MALAYSIA</small></span></a>
+<nav class="nav" aria-label="Navigasi utama"><a href="#products">Servis</a><a href="#about">Tentang</a><a href="#support">Sokongan</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="headline"><div class="wrap hero-inner">
+<div><p class="overline">Pembangunan aplikasi Android · Malaysia</p><h1 id="headline">Ada idea app? <span>Jom bina.</span></h1><p class="lede">Saya bina aplikasi Android untuk bisnes kecil dan projek peribadi. Projek ringkas terpilih boleh bermula <strong>bawah RM100</strong>, bergantung pada skop.</p><div class="actions"><a class="button primary" href="mailto:airulbisnes2024@gmail.com?subject=Pertanyaan%20projek%20aplikasi%20Android">Bincang melalui e-mel <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a><a class="button" href="#products">Lihat servis <span aria-hidden="true">↓</span></a></div></div>
+<svg class="hero-art" viewBox="0 0 490 400" aria-hidden="true" focusable="false">
+<defs><linearGradient id="back" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#305347"/><stop offset="1" stop-color="#19362e"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" stroke="#b1cdb7" stroke-opacity=".17" fill="none"/></pattern><pattern id="board" width="60" height="60" patternUnits="userSpaceOnUse"><path fill="#dcf3a2" d="M0 0h30v30H0zM30 30h30v30H30z"/></pattern></defs>
+<rect x="1" y="1" width="488" height="398" rx="26" fill="url(#back)" stroke="#648477"/><rect x="16" y="16" width="458" height="368" rx="18" fill="url(#grid)"/>
+<g transform="rotate(-9 178 176)"><rect x="47" y="65" width="250" height="218" rx="18" fill="#0e241d" opacity=".6"/><rect x="40" y="53" width="250" height="218" rx="18" fill="#f4f7ee"/><path d="M40 97h250" stroke="#ccdbcf"/><circle cx="63" cy="76" r="4" fill="#54836b"/><circle cx="78" cy="76" r="4" fill="#a9c3b0"/><circle cx="93" cy="76" r="4" fill="#c7d9ca"/><rect x="61" y="118" width="89" height="9" rx="4" fill="#6d8e7d"/><rect x="61" y="136" width="56" height="6" rx="3" fill="#becfc0"/><path d="M64 232h197M64 205h197M64 178h197" fill="none" stroke="#d8e2d7"/><path d="M65 227l33-17 33 5 33-33 33 8 33-42 28 7" fill="none" stroke="#3d7457" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="258" cy="155" r="6" fill="#3d7457"/></g>
+<g transform="rotate(10 346 256)"><rect x="267" y="139" width="128" height="225" rx="22" fill="#0b221a" opacity=".65"/><rect x="258" y="131" width="128" height="225" rx="22" fill="#25483a" stroke="#a6bd9b" stroke-width="2"/><rect x="268" y="142" width="108" height="203" rx="15" fill="#eaf3df"/><path d="M306 151h32" stroke="#466755" stroke-width="4" stroke-linecap="round"/><rect x="280" y="174" width="84" height="61" rx="10" fill="#cfe5ad"/><path d="M306 202h31m-15.5-15.5v31" stroke="#315940" stroke-width="3" stroke-linecap="round"/><rect x="280" y="249" width="84" height="21" rx="6" fill="#c2d7c7"/><rect x="280" y="280" width="55" height="8" rx="4" fill="#7da38b"/><rect x="280" y="301" width="84" height="24" rx="7" fill="#315940"/></g>
+<path d="M400 75v48m-24-24h48M100 314v32m-16-16h32" stroke="#dcf3a2" stroke-width="2" stroke-linecap="round"/><circle cx="400" cy="99" r="17" fill="none" stroke="#dcf3a2" stroke-opacity=".55"/>
+</svg></div></section>
+<section class="section wrap" id="products" aria-labelledby="products-title">
+<p class="overline">Servis pembangunan</p><h2 id="products-title">Apa yang boleh kita bina</h2>
+<div class="cards">
+<article class="card"><div class="card-top"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="12" rx="2"/><path d="M8 20h8m-4-5v5M8 11l3-3 2 2 3-4"/></svg></span></div><h3>Aplikasi bisnes</h3><p>Aplikasi ringkas untuk kerja harian, seperti katalog produk, rekod stok atau pengurusan tempahan.</p></article>
+<article class="card"><div class="card-top"><span class="icon game" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 5 4 4-7 4 7 5-4-3 11H6L3 7Zm3 14h12"/></svg></span></div><h3>Prototaip aplikasi</h3><p>Versi awal untuk mencuba idea dan melihat bagaimana aplikasi berfungsi sebelum tambah ciri.</p></article>
+</div>
+</section>
+<div class="company"><div class="wrap columns section">
+<section id="about" aria-labelledby="about-title"><p class="overline">Tentang EYRUL TRADING</p><h2 id="about-title">Pembangun aplikasi dari Malaysia.</h2><p>Untuk mula, e-melkan fungsi utama app, siapa yang akan guna dan bajet anggaran. Kita boleh tentukan versi paling ringkas yang sesuai dengan bajet anda.</p></section>
+<section id="support" aria-labelledby="support-title"><p class="overline">Bantuan pengguna</p><h2 id="support-title">Sokongan &amp; polisi</h2><div class="support-links"><a href="contact.html">Hubungi untuk sokongan <span aria-hidden="true">→</span></a><a href="privacy-policy.html">Dasar privasi aplikasi bisnes <span aria-hidden="true">→</span></a><a href="delete-account.html">Pemadaman akaun <span aria-hidden="true">→</span></a><a href="papan-panglima-privacy.html">Dasar privasi permainan <span aria-hidden="true">→</span></a></div></section>
+</div></div>
 </main>
-<footer>
-  <a class="brand footer-brand" href="index.html"><span class="brand-mark">EY</span><span>EYRUL TRADING<small>MALAYSIA</small></span></a>
-  <span>© <span id="year"></span> EYRUL TRADING. All rights reserved.</span>
-  <span><a href="privacy-policy.html">Privacy</a> · <a href="contact.html">Contact</a></span>
-</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+<footer class="sitefoot"><div class="wrap foot-inner"><a class="brand" href="./">EYRUL TRADING</a><span>Dibangunkan di Malaysia</span><span>© <span id="year">2026</span> EYRUL TRADING. Hak cipta terpelihara.</span></div></footer>
+<script>document.getElementById('year').textContent=String(new Date().getFullYear());</script>
 </body>
 </html>
